@@ -1,3 +1,4 @@
+from os import system as sys
 
 pyses = sys("pidof python3")
 pykill = sys("kill -9 {pyses}")

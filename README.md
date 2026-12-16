@@ -4,4 +4,5 @@ this xmas tree 3d script is meant for the raspberry pi. it's for the newer relea
 use the manage.sh script and select a option to choose from
 # what's changed
 brightness 1/0.5 -> 0.1 (safes the lights)
+
 added a menu instead of a shell (for ease of use)

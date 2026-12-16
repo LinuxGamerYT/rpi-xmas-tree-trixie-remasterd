@@ -1,5 +1,7 @@
 # xmas-tree-3d-raspberrypi-trixie remastered
-this xmas tree 3d script is meant for the raspberry pi. it's for the newer releases of raspbian/ raspberry pi os (bookworm/trixie)
+this xmas tree 3d script is meant for the raspberry pi. 
+
+it's for the newer releases of raspbian/ raspberry pi os (bookworm/trixie)
 # how to use
 use the manage.sh script and select a option to choose from
 # what's changed

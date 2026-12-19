@@ -7,7 +7,7 @@ WIDTH=40
 CHOICE_HEIGHT=4
 BACKTITLE="Xmas tree header control trixie+"
 TITLE="Xmas tree header control trixie+"
-MENU="What would you like to do with the xmas-tree"
+MENU="What would you like to do with the xmas-tree?"
 
 OPTIONS=(1 "On"
          2 "Off"
@@ -15,6 +15,7 @@ OPTIONS=(1 "On"
          4 "Randomsparkles"
          5 "onebyone"
          6 "huecycle"
+         7 "choose a solid color"
          )
 
 CHOICE=$(dialog --clear \
@@ -30,7 +31,7 @@ case $CHOICE in
         1)
             python3 $SCRIPT_DIR/tree/on.py
             ;;
-        2) 
+        2)  
             python3 $SCRIPT_DIR/tree/off.py
             ;;
         3) 
@@ -45,4 +46,9 @@ case $CHOICE in
         6)
             python3 $SCRIPT_DIR/tree/examples/huecycle.py
             ;;
+        7) 
+            cd tree
+            ./color-chooser.sh
+            ;;
+            
 esac

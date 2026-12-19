@@ -25,7 +25,7 @@ class Pixel:
 
 
 class RGBXmasTree(SPIDevice):
-    def __init__(self, pixels=25, brightness=1, mosi_pin=12, clock_pin=25, *args, **kwargs):
+    def __init__(self, pixels=25, brightness=0.1, mosi_pin=12, clock_pin=25, *args, **kwargs):
         super().__init__(mosi_pin=mosi_pin, clock_pin=clock_pin, *args, **kwargs)
         self._pixels = [Pixel(parent=self, index=i) for i in range(pixels)]
         self._value = [(0, 0, 0)] * pixels
